@@ -1,0 +1,294 @@
+{
+    "alive": {
+        "categories": [
+            "athlete",
+            "insect",
+            "person",
+            "plant",
+            "tree",
+            "flower",
+            "animal part",
+            "body part",
+            "state of being",
+            "animal",
+            "fish",
+            "dog",
+            "dog breed",
+            "bird",
+            "creature"
+        ],
+        "properties": [
+            "size",
+            "popularity",
+            "lifespan"
+        ]
+    },
+    "vehicle": {
+        "categories": [
+            "motorcycle",
+            "vehicle",
+            "vehicle component",
+            "engine",
+            "component"
+        ],
+        "properties": [
+            "size",
+            "weight",
+            "speed"
+        ]
+    },
+    "object": {
+        "categories": [
+            "art",
+            "apparel",
+            "company",
+            "container",
+            "device",
+            "electronic device",
+            "electronics",
+            "lighting device",
+            "object",
+            "tool",
+            "toy",
+            "visual medium",
+            "media",
+            "product",
+            "advertisement",
+            "timepiece",
+            "footwear",
+            "building",
+            "clothing",
+            "material",
+            "furniture",
+            "boat",
+            "craft",
+            "weapon",
+            "color",
+            "instrument",
+            "title",
+            "sound",
+            "jewelry",
+            "liquid",
+            "software",
+            "accessory",
+            "cleaning product",
+            "exercise equipment",
+            "exercise machine"
+        ],
+        "properties": [
+            "weight",
+            "size",
+            "strength"
+        ]
+    },
+    "concept": {
+        "categories": [
+            "fiction",
+            "abbreviation",
+            "attribute",
+            "organization",
+            "character",
+            "fictional character",
+            "category",
+            "direction",
+            "time",
+            "field",
+            "quality",
+            "structure",
+            "state of mind",
+            "concept"
+        ],
+        "properties": [
+            "size",
+            "weight",
+            "speed"
+        ]
+    },
+    "eatable": {
+        "categories": [
+            "fruit",
+            "food",
+            "beverage",
+            "vegetable",
+            "drink",
+            "solid state of water"
+        ],
+        "properties": [
+            "sour",
+            "sweet",
+            "salty"
+        ]
+    },
+    "geographical-geological": {
+        "categories": [
+            "geology",
+            "geological",
+            "mountain",
+            "geographic",
+            "geographical",
+            "monument",
+            "landmark",
+            "geographical feature",
+            "geological feature",
+            "natural_resource",
+            "natural_feature",
+            "environment",
+            "nature",
+            "ecosystem",
+            "biome",
+            "natural phenomenon"
+        ],
+        "properties": [
+            "population",
+            "climate",
+            "elevation"
+        ]
+    },
+    "place": {
+        "categories": [
+            "place",
+            "city",
+            "state",
+            "country",
+            "location"
+        ],
+        "properties": [
+            "population",
+            "climate",
+            "elevation"
+        ]
+    },
+    "action": {
+        "categories": [
+            "greeting",
+            "activity",
+            "action",
+            "medical_procedure",
+            "travel",
+            "sport",
+            "sports",
+            "sport_equipment",
+            "fitness equipment",
+            "energy",
+            "exercise"
+        ],
+        "properties": [
+            "difficult",
+            "expensive",
+            "creative"
+        ]
+    },
+    "occupation": {
+        "categories": [
+            "occupation",
+            "transportation",
+            "military",
+            "profession",
+            "finance",
+            "business",
+            "entertainment",
+            "model",
+            "medical",
+            "technology",
+            "literature",
+            "service",
+            "industry",
+            "science",
+            "astronomy"
+        ],
+        "properties": [
+            "fun",
+            "big",
+            "functional"
+        ]
+    },
+    "education": {
+        "categories": [
+            "education",
+            "educational",
+            "field of study",
+            "educational institution"
+        ],
+        "properties": [
+            "fun",
+            "big",
+            "functional"
+        ]
+    },
+    "miscellaneous": {
+        "categories": [
+            "weather",
+            "weather phenomenon",
+            "condition",
+            "property feature",
+            "emotion",
+            "game",
+            "hobby",
+            "biology",
+            "equipment",
+            "mythological_creature",
+            "television genre",
+            "event",
+            "infrastructure",
+            "measurement",
+            "musical instrument",
+            "artwork",
+            "residential building",
+            "body of water",
+            "supplement",
+            "story",
+            "watercraft",
+            "celestial body",
+            "video game",
+            "network",
+            "archaeology",
+            "appliance",
+            "writing",
+            "surface",
+            "art form",
+            "music",
+            "currency",
+            "accommodation",
+            "mathematical term"
+        ],
+        "properties": [
+            "size",
+            "price",
+            "components"
+        ]
+    },
+    "rock-mineral": {
+        "categories": [
+            "mineral",
+            "gemstone",
+            "mineral",
+            "rock",
+            "stone",
+            "element",
+            "metal",
+            "precious metal"
+        ],
+        "properties": [
+            "mass",
+            "temperature",
+            "velocity"
+        ]
+    },
+    "people": {
+        "categories": [
+            "people",
+            "person",
+            "family",
+            "behavior",
+            "personal care",
+            "personal item",
+            "protective gear",
+            "social group"
+        ],
+        "properties": [
+            "complexity",
+            "popularity",
+            "emotional intensity"
+        ]
+    }
+}
